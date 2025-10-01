@@ -1,0 +1,53 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: 80px;
+  border-bottom: 1px solid var(--boticario);
+  position: fixed;
+  background-color: var(--background);
+  top: 0;
+  z-index: 99;
+}
+
+.header__content {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header__logo img {
+  height: 48px;
+}
+
+.nav-link {
+  color: var(--foreground);
+  text-decoration: none;
+  font-size: 1.25rem;
+  font-weight: 500;
+  transition: color 0.3s ease;
+  position: relative;
+}
+
+.nav-link:hover {
+  color: var(--qdb);
+}
+
+.nav-link--active {
+  color: var(--qdb);
+}
+
+.nav-link--active::after {
+  content: '';
+  width: 100%;
+  height: 2px;
+  background-color: var(--qdb);
+  position: absolute;
+  bottom: -6px;
+  left: 0;
+}
